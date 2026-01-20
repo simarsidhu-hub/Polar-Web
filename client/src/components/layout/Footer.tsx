@@ -1,4 +1,4 @@
-import { Truck, MapPin, Mail, Phone, Facebook, Twitter, Linkedin, Instagram } from "lucide-react";
+import { Truck, MapPin, Mail, Phone } from "lucide-react";
 
 export function Footer() {
   return (
@@ -62,12 +62,6 @@ export function Footer() {
           <p className="text-sm text-gray-500">
             © {new Date().getFullYear()} Polar Logistics. All rights reserved.
           </p>
-          <div className="flex items-center gap-4">
-            <a href="#" className="text-gray-400 hover:text-white transition-colors"><Facebook className="h-5 w-5" /></a>
-            <a href="#" className="text-gray-400 hover:text-white transition-colors"><Twitter className="h-5 w-5" /></a>
-            <a href="#" className="text-gray-400 hover:text-white transition-colors"><Linkedin className="h-5 w-5" /></a>
-            <a href="#" className="text-gray-400 hover:text-white transition-colors"><Instagram className="h-5 w-5" /></a>
-          </div>
         </div>
       </div>
     </footer>
