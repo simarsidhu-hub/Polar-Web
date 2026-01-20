@@ -60,12 +60,9 @@ export function Services() {
                     <service.icon className="h-7 w-7" />
                   </div>
                   <h3 className="text-xl font-bold text-primary mb-3 font-display">{service.title}</h3>
-                  <p className="text-gray-500 mb-6 leading-relaxed">
+                  <p className="text-gray-500 leading-relaxed">
                     {service.desc}
                   </p>
-                  <a href="#" className="inline-flex items-center text-secondary font-medium hover:text-primary transition-colors">
-                    Learn more <ArrowRight className="h-4 w-4 ml-1" />
-                  </a>
                 </CardContent>
               </Card>
             </motion.div>
