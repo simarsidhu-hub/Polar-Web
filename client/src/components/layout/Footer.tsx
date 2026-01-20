@@ -44,11 +44,11 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-gray-400">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-secondary shrink-0" />
-                <span>46 Kushner Crescent,<br />Winnipeg, MB R2P 0P1</span>
+                <span>Kushner Crescent,<br />Winnipeg, MB R2P 0P1</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-secondary shrink-0" />
-                <span>(204) 555-0123</span>
+                <span>(204) 963-1311</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-secondary shrink-0" />
