@@ -55,7 +55,7 @@ export function QuoteForm() {
             <span className="text-secondary font-bold tracking-wider uppercase text-sm">Get Started</span>
             <h2 className="text-4xl md:text-5xl font-display font-bold mt-2 mb-6">Ready to Ship? <br/>Get a Free Quote.</h2>
             <p className="text-gray-400 text-lg mb-8 max-w-lg">
-              Experience the Polar Logistics difference. Fill out the form and we'll get back to you within 30 minutes during business hours.
+              Experience the Polar Logistics difference. Fill out the form and we'll get back to you within 30 minutes during business hours. For direct inquiries, email us at simarsidhu0008@gmail.com.
             </p>
             
             <div className="space-y-6">
