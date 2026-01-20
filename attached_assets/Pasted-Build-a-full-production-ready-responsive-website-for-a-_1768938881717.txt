@@ -1,0 +1,41 @@
+Build a full, production-ready, responsive website for a Canadian last-mile delivery startup called “Polar Logistics” (Winnipeg, Manitoba). The design should feel like a big, trusted logistics brand (clean, bold typography, lots of whitespace, modern corporate look). Use a blue/black/white palette (icy “polar” vibe), subtle gradients, and smooth micro-animations.
+
+Tech requirements:
+- Use HTML + CSS + JavaScript (or React if easier), but keep it simple to run in Replit.
+- Mobile-first responsive layout.
+- Fast loading, accessible (ARIA labels, keyboard navigation), SEO-friendly meta tags.
+- Include a sticky header with logo text “POLAR LOGISTICS” and nav links.
+- Include a modern footer with business info and quick links.
+- Add a lightweight “request a quote” form with client-side validation (name, phone, email, pickup address, drop-off address, package size, notes). On submit, show a success toast/modal (no backend needed).
+- Add a “Track a Package” UI section: input tracking ID, and show a simulated tracking timeline (use dummy data and animate the steps).
+- Add a “Services” section with cards and icons:
+  1) Same-Day Local Delivery
+  2) Next-Day Delivery
+  3) Scheduled Business Pickups
+  4) Returns & Reverse Logistics
+  5) Multi-Stop Route Delivery
+  6) Small Parcel Delivery
+- Add a “Why Polar Logistics” section with metrics counters (e.g., 98% on-time, 24/7 support, real-time updates, insured deliveries).
+- Add a “How it Works” stepper (Book → Pickup → Sort → Deliver → Proof of Delivery).
+- Add a “Business Solutions” section for small businesses (subscriptions, bulk pickup, invoicing).
+- Add a “Careers / Driver Partner” section with a short application form (name, phone, vehicle type, availability).
+- Add a “Testimonials” slider (3–5 testimonials).
+- Add a “Service Area” section: Winnipeg + surrounding areas, with a simple stylized map graphic (SVG or illustration) and a list of neighborhoods (e.g., North End, Downtown, St. Vital, Transcona, Fort Garry).
+- Add a contact section with:
+  - Address: 46 Kushner Crescent, Winnipeg, MB R2P 0P1
+  - Phone placeholder: (204) 000-0000
+  - Email placeholder: info@polarlogistics.ca
+  - Business hours placeholder.
+- Add a hero section with headline + subheadline + 2 CTAs:
+  CTA1: “Request a Quote”
+  CTA2: “Track Package”
+  Use a professional logistics-style background (abstract shapes/SVG; do not use copyrighted images).
+- Add a “Trust” strip with partner-style badges (e.g., Secure Payments, Proof of Delivery, Real-time Updates, Insured).
+- Include a simple theme configuration at the top (colors, fonts).
+- Provide all code in the project with clear file structure, comments, and sample content.
+- Make sure everything is polished: spacing, consistent typography, hover states, and smooth scrolling.
+
+Output:
+- Create the full website with all sections above.
+- Include sample text/copy tailored to Polar Logistics.
+- Ensure the site looks premium and “enterprise”.

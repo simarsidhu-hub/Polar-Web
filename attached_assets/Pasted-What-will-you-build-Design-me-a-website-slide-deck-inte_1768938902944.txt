@@ -1,0 +1,228 @@
+What will you build?
+
+Design me a website, slide deck, interactive prototype…
+Start with an idea
+AI Chat screenshot 1
+Use this idea
+AI Chat
+AI Apps
+Replit
+Brainstorming buddy screenshot 1
+Use this idea
+Brainstorming buddy
+AI Apps
+Replit
+Recipe generator screenshot 1
+Use this idea
+Recipe generator
+AI Apps
+Replit
+Landing page screenshot 1
+Use this idea
+Landing page
+Websites
+Replit
+Portfolio screenshot 1
+Use this idea
+Portfolio
+Websites
+Replit
+Link-in-bio screenshot 1
+Use this idea
+Link-in-bio
+Websites
+Replit
+KPI dashboard screenshot 1
+Use this idea
+KPI dashboard
+Business Apps
+Replit
+Roadmap planner screenshot 1
+Use this idea
+Roadmap planner
+Business Apps
+Replit
+Ecommerce store screenshot 1
+Use this idea
+Ecommerce store
+Business Apps
+Replit
+Habit tracker screenshot 1
+Use this idea
+Habit tracker
+Personal Software
+Replit
+Local landmarks screenshot 1
+Use this idea
+Local landmarks
+Personal Software
+Replit
+Electronic synth screenshot 1
+Use this idea
+Electronic synth
+Personal Software
+Replit
+Build smarter, ship faster
+Workflow Automation
+Automate the routine, focus on what matters.
+Create agents and automations to handle repetitive or operational work. Plug them into tools & data you already use, and build bots or automations that save you time to focus on what truly matters
+Agent Chat
+Describe it. Publish It. Improve it.
+Tell the Agent what you're building — it writes real production-ready code, evolves it as you iterate, and stays out of your way while you build.
+Design Controls
+Granular controls so your app matches your vision.
+Import your designs or integrate your design system, refine in a live visual editor, and ship instantly with no friction. What you design is exactly what users see.
+Full-Stack Infrastructure
+Built-in services and powerful integrations with zero setup
+Built-in Authentication, Database, Hosting, and Monitoring — ready to go from day one. Need Stripe or OpenAI? They plug in cleanly, securely, no API keys required.
+Enterprise Controls
+Security & controls that scale to enterprise.
+SSO/SAML, SOC2 & all the standard Enterprise admin controls. Plus, pre deployment security screening, secure in-built services and better defaults to ensure the apps you build remain secure too.
+Learn how to get the most out of Replit
+Our collaboration with Replit democratizes application development
+Our collaboration with Replit democratizes application development enabling business teams across enterprises to innovate and solve problems without traditional technical barriers. Our relationship exemplifies our commitment to making powerful development tools accessible to everyone.
+
+Deb Cupp
+Deb Cupp
+President, Microsoft Americas
+Replit gets you from 0→1 in breakneck speed
+If I went to my developer and said, make this, it would probably take him a week of his time. I did it in an hour or two
+
+Preston Zeller
+Preston Zeller
+Chief Growth Officer, Batchdata
+I asked Replit to "clone LinkedIn"
+just to see how far it would get with a single prompt. The result? A surprisingly functional prototype. It's a powerful reminder: with the right framing, today's AI tools can turn a single idea into working software.
+
+Reid Hoffman
+Reid Hoffman
+Co-founder, LinkedIn
+I can honestly say that if it weren't for Replit
+and that prototype that I was able to build in two weeks, it just wouldn't have happened. The opportunity would have perished. Someone else would have done it first... Replit for us was the way to actually do it. And it actually completely and utterly changed the trajectory of our company in a massive way.
+
+Scott Stevenson
+Scott Stevenson
+Co-founder & CEO, Spellbook
+Ok, I'm addicted to Replit
+For my entire design career, I've always had to hire developers to do even the most basic stuff for me. Having an absolute blast having a free AI programmer at my behest.
+
+Andrew Wilkinson
+Andrew Wilkinson
+Co-founder, Tiny
+The ability to go from idea to working application in minutes
+has opened new possibilities for innovation across our portfolio. We're seeing apps built in 45 minutes that saves our team hours every week.
+
+Key Vaidya
+Key Vaidya
+Portfolio CTO, HG Capital
+Plans & Pricing
+
+Starter
+Free
+Build anything, right in Replit.
+Free daily Agent credits
+Free credits for AI integrations
+Publish 1 app
+Limited Agent intelligence
+Replit Core
+$20
+per month
+billed annually
+Create, launch, and share your apps.
+$25 of monthly credits
+Access to latest models
+Publish and host live apps
+Autonomous long builds
+Remove "Made with Replit" badge
+Pay-as-you-go for additional usage
+Teams
+$35
+per user, per month
+billed annually
+Bring the power of Replit to your entire team.
+Everything included with Replit Core
+$40/mo in usage credits included
+Upfront credits on annual plan
+50 Viewer seats
+Centralized billing
+Role-based access control
+Private deployments
+Enterprise
+Custom pricing
+Meet your security and performance needs.
+Everything in Teams
+Custom Viewer Seats
+SSO/SAML
+SCIM
+Advanced privacy controls
+Design system support
+Data warehouse connections
+Custom pricing
+Dedicated support
+Handy Links
+About us
+Vibe Coding 101
+Help
+How to guides
+Import from GitHub
+Status
+Additional resources
+Brand kit
+Partnerships
+Legal
+Terms of service
+Commercial agreement
+Privacy
+Subprocessors
+DPA
+Report abuse
+Connect
+X / Twitter
+Tiktok
+Facebook
+Instagram
+Linkedin
+All rights reserved. Copyright © 2026 Replit, Inc.
+Attached file
+Pasted-Build-a-full-production-ready-responsive-website-for-a-_1768938881717.txt
+Build a full, production-ready, responsive website for a Canadian last-mile delivery startup called “Polar Logistics” (Winnipeg, Manitoba). The design should feel like a big, trusted logistics brand (clean, bold typography, lots of whitespace, modern corporate look). Use a blue/black/white palette (icy “polar” vibe), subtle gradients, and smooth micro-animations.
+
+Tech requirements:
+- Use HTML + CSS + JavaScript (or React if easier), but keep it simple to run in Replit.
+- Mobile-first responsive layout.
+- Fast loading, accessible (ARIA labels, keyboard navigation), SEO-friendly meta tags.
+- Include a sticky header with logo text “POLAR LOGISTICS” and nav links.
+- Include a modern footer with business info and quick links.
+- Add a lightweight “request a quote” form with client-side validation (name, phone, email, pickup address, drop-off address, package size, notes). On submit, show a success toast/modal (no backend needed).
+- Add a “Track a Package” UI section: input tracking ID, and show a simulated tracking timeline (use dummy data and animate the steps).
+- Add a “Services” section with cards and icons:
+  1) Same-Day Local Delivery
+  2) Next-Day Delivery
+  3) Scheduled Business Pickups
+  4) Returns & Reverse Logistics
+  5) Multi-Stop Route Delivery
+  6) Small Parcel Delivery
+- Add a “Why Polar Logistics” section with metrics counters (e.g., 98% on-time, 24/7 support, real-time updates, insured deliveries).
+- Add a “How it Works” stepper (Book → Pickup → Sort → Deliver → Proof of Delivery).
+- Add a “Business Solutions” section for small businesses (subscriptions, bulk pickup, invoicing).
+- Add a “Careers / Driver Partner” section with a short application form (name, phone, vehicle type, availability).
+- Add a “Testimonials” slider (3–5 testimonials).
+- Add a “Service Area” section: Winnipeg + surrounding areas, with a simple stylized map graphic (SVG or illustration) and a list of neighborhoods (e.g., North End, Downtown, St. Vital, Transcona, Fort Garry).
+- Add a contact section with:
+  - Address: 46 Kushner Crescent, Winnipeg, MB R2P 0P1
+  - Phone placeholder: (204) 000-0000
+  - Email placeholder: info@polarlogistics.ca
+  - Business hours placeholder.
+- Add a hero section with headline + subheadline + 2 CTAs:
+  CTA1: “Request a Quote”
+  CTA2: “Track Package”
+  Use a professional logistics-style background (abstract shapes/SVG; do not use copyrighted images).
+- Add a “Trust” strip with partner-style badges (e.g., Secure Payments, Proof of Delivery, Real-time Updates, Insured).
+- Include a simple theme configuration at the top (colors, fonts).
+- Provide all code in the project with clear file structure, comments, and sample content.
+- Make sure everything is polished: spacing, consistent typography, hover states, and smooth scrolling.
+
+Output:
+- Create the full website with all sections above.
+- Include sample text/copy tailored to Polar Logistics.
+- Ensure the site looks premium and “enterprise”.
