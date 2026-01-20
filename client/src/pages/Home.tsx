@@ -7,7 +7,6 @@ import { TrackingUI } from "@/components/home/TrackingUI";
 import { QuoteForm } from "@/components/home/QuoteForm";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { ServiceArea } from "@/components/home/ServiceArea";
-import { BusinessSolutions } from "@/components/home/BusinessSolutions";
 import { Careers } from "@/components/home/Careers";
 import { Card, CardContent } from "@/components/ui/card";
 import { User } from "lucide-react";
@@ -83,7 +82,6 @@ export default function Home() {
       <TrustStrip />
       <Services />
       <Metrics />
-      <BusinessSolutions />
       <HowItWorks />
       <TrackingUI />
       <ServiceArea />

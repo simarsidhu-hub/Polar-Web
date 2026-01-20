@@ -19,7 +19,6 @@ export function Navbar() {
   const navLinks = [
     { name: "Services", href: "#services" },
     { name: "Tracking", href: "#tracking" },
-    { name: "Business Solutions", href: "#business" },
     { name: "Careers", href: "#careers" },
     { name: "Contact", href: "#contact-us" },
   ];
