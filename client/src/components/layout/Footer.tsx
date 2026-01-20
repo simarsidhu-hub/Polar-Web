@@ -60,7 +60,7 @@ export function Footer() {
 
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-500">
-            © {new Date().getFullYear()} Polar Logistics. All rights reserved.
+            © 2025 Polar Logistics. All rights reserved.
           </p>
         </div>
       </div>
