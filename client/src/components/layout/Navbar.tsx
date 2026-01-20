@@ -21,7 +21,7 @@ export function Navbar() {
     { name: "Tracking", href: "#tracking" },
     { name: "Business Solutions", href: "#business" },
     { name: "Careers", href: "#careers" },
-    { name: "Contact", href: "#quote" },
+    { name: "Contact", href: "#contact-us" },
   ];
 
   return (

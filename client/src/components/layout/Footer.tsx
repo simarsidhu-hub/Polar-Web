@@ -39,7 +39,7 @@ export function Footer() {
             </ul>
           </div>
 
-          <div>
+          <div id="contact-us">
             <h3 className="text-lg font-display font-bold mb-4">Contact Us</h3>
             <ul className="space-y-3 text-sm text-gray-400">
               <li className="flex items-start gap-3">
