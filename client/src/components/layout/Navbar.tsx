@@ -21,7 +21,7 @@ export function Navbar() {
     { name: "Tracking", href: "#tracking" },
     { name: "Business Solutions", href: "#business" },
     { name: "Careers", href: "#careers" },
-    { name: "Contact", href: "#contact" },
+    { name: "Contact", href: "#quote" },
   ];
 
   return (
@@ -54,9 +54,11 @@ export function Navbar() {
               {link.name}
             </a>
           ))}
-          <Button className="bg-primary hover:bg-primary/90 text-white font-medium rounded-full px-6">
-            Request Quote
-          </Button>
+          <a href="#quote">
+            <Button className="bg-primary hover:bg-primary/90 text-white font-medium rounded-full px-6">
+              Request Quote
+            </Button>
+          </a>
         </div>
 
         {/* Mobile Toggle */}
@@ -81,9 +83,11 @@ export function Navbar() {
               {link.name}
             </a>
           ))}
-          <Button className="w-full bg-primary text-white mt-2">
-            Request Quote
-          </Button>
+          <a href="#quote" onClick={() => setMobileMenuOpen(false)}>
+            <Button className="w-full bg-primary text-white mt-2">
+              Request Quote
+            </Button>
+          </a>
         </div>
       )}
     </nav>

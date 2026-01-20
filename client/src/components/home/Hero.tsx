@@ -40,12 +40,16 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 h-14 text-base shadow-lg shadow-primary/20 transition-transform hover:-translate-y-1">
-              Request a Quote <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
-            <Button size="lg" variant="outline" className="border-2 border-primary/10 hover:bg-white hover:border-primary/30 text-primary rounded-full px-8 h-14 text-base bg-white/50 backdrop-blur-sm">
-              <Box className="mr-2 h-5 w-5" /> Track Package
-            </Button>
+            <a href="#quote">
+              <Button size="lg" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full px-8 h-14 text-base shadow-lg shadow-primary/20 transition-transform hover:-translate-y-1">
+                Request a Quote <ArrowRight className="ml-2 h-5 w-5" />
+              </Button>
+            </a>
+            <a href="#tracking">
+              <Button size="lg" variant="outline" className="w-full border-2 border-primary/10 hover:bg-white hover:border-primary/30 text-primary rounded-full px-8 h-14 text-base bg-white/50 backdrop-blur-sm">
+                <Box className="mr-2 h-5 w-5" /> Track Package
+              </Button>
+            </a>
           </div>
         </motion.div>
       </div>
