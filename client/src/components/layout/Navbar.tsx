@@ -54,7 +54,7 @@ export function Navbar() {
               {link.name}
             </a>
           ))}
-          <a href="#quote">
+          <a href="#quote" className="contents">
             <Button className="bg-primary hover:bg-primary/90 text-white font-medium rounded-full px-6">
               Request Quote
             </Button>
@@ -83,7 +83,7 @@ export function Navbar() {
               {link.name}
             </a>
           ))}
-          <a href="#quote" onClick={() => setMobileMenuOpen(false)}>
+          <a href="#quote" className="contents" onClick={() => setMobileMenuOpen(false)}>
             <Button className="w-full bg-primary text-white mt-2">
               Request Quote
             </Button>
