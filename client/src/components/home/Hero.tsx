@@ -46,8 +46,8 @@ export function Hero() {
               </Button>
             </a>
             <a href="#tracking" className="contents">
-              <Button size="lg" variant="outline" className="w-full border-2 border-primary/10 hover:bg-white hover:border-primary/30 text-primary rounded-full px-8 h-14 text-base bg-white/50 backdrop-blur-sm">
-                <Box className="mr-2 h-5 w-5" /> Track Package
+              <Button size="lg" variant="outline" className="w-full border-2 border-primary/10 hover:bg-white hover:border-secondary text-primary rounded-full px-8 h-14 text-base bg-white/50 backdrop-blur-sm transition-all hover:-translate-y-1">
+                <Box className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform" /> Track Package
               </Button>
             </a>
           </div>

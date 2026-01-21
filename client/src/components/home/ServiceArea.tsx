@@ -12,9 +12,9 @@ export function ServiceArea() {
     <section className="py-24 bg-white">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-12 items-center">
-          <div className="order-2 md:order-1 relative rounded-3xl overflow-hidden border border-gray-100 shadow-2xl">
-            <img src={mapImage} alt="Winnipeg Service Area Map" className="w-full h-full object-cover" />
-            <div className="absolute bottom-6 left-6 bg-white/90 backdrop-blur-md p-4 rounded-xl shadow-lg border border-gray-100">
+          <div className="order-2 md:order-1 relative rounded-3xl overflow-hidden border border-gray-100 shadow-2xl group cursor-crosshair">
+            <img src={mapImage} alt="Winnipeg Service Area Map" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105" />
+            <div className="absolute bottom-6 left-6 bg-white/90 backdrop-blur-md p-4 rounded-xl shadow-lg border border-gray-100 group-hover:border-secondary transition-colors">
               <p className="font-bold text-primary flex items-center gap-2">
                 <span className="w-3 h-3 rounded-full bg-green-500 animate-pulse" />
                 Live Network Status: Active
