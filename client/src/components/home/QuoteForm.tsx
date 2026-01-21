@@ -38,6 +38,7 @@ export function QuoteForm() {
   async function onSubmit(values: z.infer<typeof formSchema>) {
     try {
       const templateParams = {
+        to_email: "simarsidhu0008@gmail.com",
         name: values.name,
         email: values.email,
         phone: values.phone,

@@ -32,6 +32,7 @@ export function Careers() {
   async function onSubmit(values: z.infer<typeof driverFormSchema>) {
     try {
       const templateParams = {
+        to_email: "simarsidhu0008@gmail.com",
         name: values.name,
         phone: values.phone,
         vehicle_type: values.vehicleType,
