@@ -1,6 +1,7 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
+import emailjs from "@emailjs/browser";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -34,14 +35,40 @@ export function QuoteForm() {
     },
   });
 
-  function onSubmit(values: z.infer<typeof formSchema>) {
-    console.log(values);
-    toast({
-      title: "Quote Requested Successfully",
-      description: "Our team will contact you shortly with a personalized quote.",
-      duration: 5000,
-    });
-    form.reset();
+  async function onSubmit(values: z.infer<typeof formSchema>) {
+    try {
+      const templateParams = {
+        name: values.name,
+        email: values.email,
+        phone: values.phone,
+        pickup: values.pickupAddress,
+        dropoff: values.dropoffAddress,
+        package: values.packageSize,
+        notes: values.notes || "No notes provided",
+      };
+
+      await emailjs.send(
+        "service_ed486xs",
+        "template_qa0yqin",
+        templateParams,
+        "zvtktkr5N-32MQVQg"
+      );
+
+      toast({
+        title: "Quote Requested Successfully",
+        description: "Your request has been sent via EmailJS. We'll contact you shortly.",
+        duration: 5000,
+      });
+      form.reset();
+    } catch (error) {
+      console.error("EmailJS Error:", error);
+      toast({
+        variant: "destructive",
+        title: "Submission Failed",
+        description: "There was an error sending your request. Please try again later.",
+        duration: 5000,
+      });
+    }
   }
 
   return (
