@@ -46,6 +46,12 @@ export function QuoteForm() {
         dropoff: values.dropoffAddress,
         package: values.packageSize,
         notes: values.notes || "No notes provided",
+        // Adding specific aliases used in QuoteRequest
+        full_name: values.name,
+        customer_email: values.email,
+        pickup_address: values.pickupAddress,
+        dropoff_address: values.dropoffAddress,
+        package_size: values.packageSize
       };
 
       await emailjs.send(

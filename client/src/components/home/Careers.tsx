@@ -38,6 +38,9 @@ export function Careers() {
         vehicle_type: values.vehicleType,
         availability: values.availability,
         form_type: "Driver Application",
+        // Adding aliases
+        full_name: values.name,
+        package_size: values.vehicleType, // using as a generic "type" field
       };
 
       await emailjs.send(

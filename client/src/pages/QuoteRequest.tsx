@@ -27,7 +27,13 @@ export default function QuotePage() {
       dropoff_address: data.dropoff_address,
       package_size: data.package_size,
       notes: data.notes || "No additional notes",
-      to_email: "simarsidhu0008@gmail.com"
+      to_email: "simarsidhu0008@gmail.com",
+      // Adding common aliases for template tags
+      name: data.full_name,
+      email: data.customer_email,
+      pickup: data.pickup_address,
+      dropoff: data.dropoff_address,
+      package: data.package_size
     };
 
     try {
