@@ -49,13 +49,14 @@ export function Services() {
           {services.map((service, idx) => (
             <motion.div
               key={idx}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: idx * 0.1 }}
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.5, delay: idx * 0.1 }}
             >
-              <Card className="h-full group hover:shadow-xl transition-all duration-300 border-gray-100 hover:-translate-y-1">
-                <CardContent className="p-8">
+              <Card className="h-full group hover:shadow-2xl transition-all duration-500 border-gray-100 hover:-translate-y-2 overflow-hidden relative">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-secondary/5 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700" />
+                <CardContent className="p-8 relative z-10">
                   <div className="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-secondary transition-colors">
                     <service.icon className="h-7 w-7" />
                   </div>
