@@ -1,10 +1,66 @@
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import * as z from "zod";
+import emailjs from "@emailjs/browser";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Card, CardContent } from "@/components/ui/card";
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Briefcase } from "lucide-react";
+import { useToast } from "@/hooks/use-toast";
+
+const driverFormSchema = z.object({
+  name: z.string().min(2, "Name is required"),
+  phone: z.string().min(10, "Valid phone number required"),
+  vehicleType: z.string().min(1, "Please select a vehicle type"),
+  availability: z.string().min(1, "Please select your availability"),
+});
 
 export function Careers() {
+  const { toast } = useToast();
+  const form = useForm<z.infer<typeof driverFormSchema>>({
+    resolver: zodResolver(driverFormSchema),
+    defaultValues: {
+      name: "",
+      phone: "",
+      vehicleType: "",
+      availability: "",
+    },
+  });
+
+  async function onSubmit(values: z.infer<typeof driverFormSchema>) {
+    try {
+      const templateParams = {
+        name: values.name,
+        phone: values.phone,
+        vehicle_type: values.vehicleType,
+        availability: values.availability,
+        form_type: "Driver Application",
+      };
+
+      await emailjs.send(
+        "service_ed486xs",
+        "template_qa0yqin",
+        templateParams,
+        "zvtktkr5N-32MQVQg"
+      );
+
+      toast({
+        title: "Application Submitted",
+        description: "Thank you! We have received your driver application.",
+      });
+      form.reset();
+    } catch (error) {
+      console.error("EmailJS Error:", error);
+      toast({
+        variant: "destructive",
+        title: "Submission Failed",
+        description: "Could not send application. Please try again.",
+      });
+    }
+  }
+
   return (
     <section id="careers" className="py-24 bg-slate-50 border-t border-gray-200">
       <div className="container mx-auto px-4 md:px-6">
@@ -17,51 +73,89 @@ export function Careers() {
                   <Briefcase className="h-6 w-6 text-secondary" />
                   Driver Application
                 </h3>
-                <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); alert("Application Submitted!"); }}>
-                  <div className="grid grid-cols-2 gap-4">
-                    <div className="space-y-2">
-                      <label className="text-sm font-medium text-gray-700">Full Name</label>
-                      <Input placeholder="Jane Doe" />
+                <Form {...form}>
+                  <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
+                    <div className="grid grid-cols-2 gap-4">
+                      <FormField
+                        control={form.control}
+                        name="name"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>Full Name</FormLabel>
+                            <FormControl>
+                              <Input placeholder="Jane Doe" {...field} />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+                      <FormField
+                        control={form.control}
+                        name="phone"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>Phone</FormLabel>
+                            <FormControl>
+                              <Input placeholder="(204) ..." {...field} />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
                     </div>
-                    <div className="space-y-2">
-                      <label className="text-sm font-medium text-gray-700">Phone</label>
-                      <Input placeholder="(204) ..." />
-                    </div>
-                  </div>
-                  
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-gray-700">Vehicle Type</label>
-                    <Select>
-                      <SelectTrigger>
-                        <SelectValue placeholder="Select Vehicle" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="sedan">Sedan / SUV</SelectItem>
-                        <SelectItem value="van">Cargo Van</SelectItem>
-                        <SelectItem value="cube">Cube Truck</SelectItem>
-                        <SelectItem value="bike">Bicycle (Downtown Only)</SelectItem>
-                      </SelectContent>
-                    </Select>
-                  </div>
+                    
+                    <FormField
+                      control={form.control}
+                      name="vehicleType"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Vehicle Type</FormLabel>
+                          <Select onValueChange={field.onChange} defaultValue={field.value}>
+                            <FormControl>
+                              <SelectTrigger>
+                                <SelectValue placeholder="Select Vehicle" />
+                              </SelectTrigger>
+                            </FormControl>
+                            <SelectContent>
+                              <SelectItem value="sedan">Sedan / SUV</SelectItem>
+                              <SelectItem value="van">Cargo Van</SelectItem>
+                              <SelectItem value="cube">Cube Truck</SelectItem>
+                              <SelectItem value="bike">Bicycle (Downtown Only)</SelectItem>
+                            </SelectContent>
+                          </Select>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
 
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-gray-700">Availability</label>
-                    <Select>
-                      <SelectTrigger>
-                        <SelectValue placeholder="When can you start?" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="immediate">Immediately</SelectItem>
-                        <SelectItem value="week">Within 1 week</SelectItem>
-                        <SelectItem value="month">Within 1 month</SelectItem>
-                      </SelectContent>
-                    </Select>
-                  </div>
+                    <FormField
+                      control={form.control}
+                      name="availability"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Availability</FormLabel>
+                          <Select onValueChange={field.onChange} defaultValue={field.value}>
+                            <FormControl>
+                              <SelectTrigger>
+                                <SelectValue placeholder="When can you start?" />
+                              </SelectTrigger>
+                            </FormControl>
+                            <SelectContent>
+                              <SelectItem value="immediate">Immediately</SelectItem>
+                              <SelectItem value="week">Within 1 week</SelectItem>
+                              <SelectItem value="month">Within 1 month</SelectItem>
+                            </SelectContent>
+                          </Select>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
 
-                  <Button className="w-full bg-primary hover:bg-primary/90 text-white mt-2">
-                    Submit Application
-                  </Button>
-                </form>
+                    <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white mt-2">
+                      Submit Application
+                    </Button>
+                  </form>
+                </Form>
               </CardContent>
             </Card>
           </div>
