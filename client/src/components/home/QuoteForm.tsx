@@ -50,7 +50,7 @@ export function QuoteForm() {
 
       await emailjs.send(
         "service_ed486xs",
-        "template_qa0yqin",
+        "template_6yj8cnj",
         templateParams,
         "zvtktkr5N-32MQVQg"
       );
