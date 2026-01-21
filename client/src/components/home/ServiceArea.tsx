@@ -13,11 +13,11 @@ export function ServiceArea() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="order-2 md:order-1 relative rounded-3xl overflow-hidden border border-gray-100 shadow-2xl group cursor-pointer">
-            <div className="w-full h-full overflow-hidden">
+            <div className="w-full h-full overflow-hidden bg-slate-200">
               <img 
                 src={mapImage} 
                 alt="Winnipeg Service Area Map" 
-                className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110" 
+                className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-110" 
               />
             </div>
             <div className="absolute bottom-6 left-6 bg-white/90 backdrop-blur-md p-4 rounded-xl shadow-lg border border-gray-100 group-hover:border-secondary transition-all duration-300 group-hover:translate-y-[-4px]">
